@@ -3,6 +3,9 @@
   "incident_type": "",
   "timestamp": "",
   "camera_id": "",
-  "image_url": "",
-  "ai_summary": ""
+  "person_count": 0,
+  "loitering": false,
+  "image": "",
+  "ai_summary": "",
+  "status": ""
 }

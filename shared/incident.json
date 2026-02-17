@@ -1,0 +1,11 @@
+{
+  "incident_id": "INC-20260217204435",
+  "timestamp": "2026-02-17T20:44:35.444245",
+  "incident_type": "Suspicious Activity",
+  "camera_id": "Camera-1",
+  "person_count": 3,
+  "loitering": true,
+  "image": "incident.jpg",
+  "ai_summary": "3 persons detected near camera",
+  "status": "Detected"
+}
